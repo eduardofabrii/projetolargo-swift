@@ -1,7 +1,5 @@
 import SwiftUI
 
-// MARK: - Ordenação
-
 enum OrdemClassificacao: String, CaseIterable {
     case relevancia = "Relevância"
     case menorPreco = "Menor Preço"
@@ -9,16 +7,10 @@ enum OrdemClassificacao: String, CaseIterable {
     case nomeAZ     = "Nome A–Z"
 }
 
-// MARK: - ViewModel
-
-/// @Observable (iOS 17+) é compatível com SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor
-/// ao contrário de ObservableObject, cujo objectWillChange precisa ser nonisolated.
 @Observable
 final class LojaViewModel {
 
     var produtos: [ProdutoArtesanal] = ProdutoArtesanal.exemplos
-
-    // MARK: Computed
 
     var favoritos: [ProdutoArtesanal] {
         produtos.filter { $0.isFavorito }
@@ -27,8 +19,6 @@ final class LojaViewModel {
     var categorias: [String] {
         Array(Set(produtos.map { $0.categoria })).sorted()
     }
-
-    // MARK: Filtragem + Ordenação
 
     func filtrar(busca: String, categoria: String?, ordem: OrdemClassificacao) -> [ProdutoArtesanal] {
         var lista = produtos
@@ -57,8 +47,6 @@ final class LojaViewModel {
     func produtos(paraCategoria categoria: String) -> [ProdutoArtesanal] {
         produtos.filter { $0.categoria == categoria }
     }
-
-    // MARK: Ações
 
     func toggleFavorito(_ id: UUID) {
         guard let idx = produtos.firstIndex(where: { $0.id == id }) else { return }

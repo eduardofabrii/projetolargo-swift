@@ -1,6 +1,5 @@
 import SwiftUI
 
-/// Exibe estrelas de avaliação (1–5) com suporte a meia-estrela.
 struct EstrelaRating: View {
     let avaliacao: Double
     var tamanho: Font = .caption2

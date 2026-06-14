@@ -1,7 +1,6 @@
 import SwiftUI
 
 struct MainTabView: View {
-    // @State + @Observable: cria a instância e rastreia mudanças automaticamente
     @State private var vm = LojaViewModel()
 
     var body: some View {
@@ -22,7 +21,6 @@ struct MainTabView: View {
                     Label("Categorias", systemImage: "square.grid.2x2.fill")
                 }
         }
-        // .environment(vm) injeta o @Observable – recebido com @Environment(LojaViewModel.self)
         .environment(vm)
         .tint(.accentColor)
     }

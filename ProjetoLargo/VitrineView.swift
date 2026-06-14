@@ -35,8 +35,6 @@ struct VitrineView: View {
         }
     }
 
-    // MARK: – Chips de filtro por categoria
-
     private var chipsFiltro: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
@@ -56,8 +54,6 @@ struct VitrineView: View {
         }
     }
 
-    // MARK: – Contador
-
     private var contadorResultados: some View {
         HStack {
             Text("\(produtosFiltrados.count) peças encontradas")
@@ -68,8 +64,6 @@ struct VitrineView: View {
         .padding(.horizontal)
         .padding(.bottom, 6)
     }
-
-    // MARK: – Grade de produtos
 
     private var grade: some View {
         LazyVGrid(columns: colunas, spacing: 14) {
@@ -85,8 +79,6 @@ struct VitrineView: View {
         .padding(.horizontal)
         .padding(.bottom)
     }
-
-    // MARK: – Estado vazio
 
     private var estadoVazio: some View {
         VStack(spacing: 16) {
@@ -106,8 +98,6 @@ struct VitrineView: View {
         .padding(.top, 72)
         .padding(.horizontal, 40)
     }
-
-    // MARK: – Toolbar ordenação
 
     @ToolbarContentBuilder
     private var toolbarOrdem: some ToolbarContent {

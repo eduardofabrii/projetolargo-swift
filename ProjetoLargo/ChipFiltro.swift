@@ -1,6 +1,5 @@
 import SwiftUI
 
-/// Chip de filtro de categoria — visual pill que alterna entre ativo/inativo.
 struct ChipFiltro: View {
     let titulo: String
     let ativo: Bool

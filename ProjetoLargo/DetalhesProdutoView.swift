@@ -35,8 +35,6 @@ struct DetalhesProdutoView: View {
         }
     }
 
-    // MARK: – Hero Image
-
     private var heroImagem: some View {
         ZStack(alignment: .bottomLeading) {
             Image(produto.imagemNome)
@@ -45,11 +43,10 @@ struct DetalhesProdutoView: View {
                 .frame(maxWidth: .infinity)
                 .frame(height: 320)
                 .clipped()
-            // Prioridade 1 → VoiceOver lê o nome (prioridade 2) antes da imagem
-            .accessibilityLabel(
-                "Imagem de \(produto.nome), artesanato de \(produto.categoria)"
-            )
-            .accessibilitySortPriority(1)
+                .accessibilityLabel(
+                    "Imagem de \(produto.nome), artesanato de \(produto.categoria)"
+                )
+                .accessibilitySortPriority(1)
 
             LinearGradient(
                 colors: [.black.opacity(0.60), .clear],
@@ -67,7 +64,6 @@ struct DetalhesProdutoView: View {
                     .clipShape(Capsule())
                     .foregroundStyle(.white)
 
-                // Prioridade 2 → lido ANTES da imagem pelo VoiceOver
                 Text(produto.nome)
                     .font(.title2)
                     .fontWeight(.bold)
@@ -77,8 +73,6 @@ struct DetalhesProdutoView: View {
             .padding(16)
         }
     }
-
-    // MARK: – Conteúdo
 
     @ViewBuilder
     private var conteudo: some View {
@@ -118,7 +112,7 @@ struct DetalhesProdutoView: View {
 
         infoSection(titulo: "SOBRE A PEÇA") {
             Text(produto.descricao)
-                .font(.body)   // escala com Dynamic Type, sem frame fixo
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
 

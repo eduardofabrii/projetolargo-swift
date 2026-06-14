@@ -3,7 +3,6 @@ import Foundation
 extension ProdutoArtesanal {
     static let exemplos: [ProdutoArtesanal] = [
 
-        // MARK: – Madeira
         ProdutoArtesanal(
             nome: "Escultura Capivara",
             artesao: "João da Silva",
@@ -49,8 +48,6 @@ extension ProdutoArtesanal {
             descricao: "Miniatura fiel de araucária entalhada em madeira maciça. Pintura à base d'água realçando os detalhes da casca. Altura 22 cm. Ótima para decoração de mesa.",
             avaliacao: 4.5
         ),
-
-        // MARK: – Arte
         ProdutoArtesanal(
             nome: "Tela Pôr do Sol",
             artesao: "Ana Pintora",
@@ -96,8 +93,6 @@ extension ProdutoArtesanal {
             descricao: "Gravura em cobre com técnica de água-forte. Tiragem limitada de 30 exemplares, numerados e assinados. Dimensões 20×30 cm.",
             avaliacao: 4.5
         ),
-
-        // MARK: – Vestuário
         ProdutoArtesanal(
             nome: "Blusa de Crochê Floral",
             artesao: "Dona Tereza",
@@ -134,8 +129,6 @@ extension ProdutoArtesanal {
             descricao: "Bolsa em macramê com cordão de algodão cru. Interior forrado em linho. Alça regulável. Dimensões 30×25 cm. Cada peça é única.",
             avaliacao: 4.7
         ),
-
-        // MARK: – Cerâmica
         ProdutoArtesanal(
             nome: "Jogo de Xícaras Pintadas",
             artesao: "Atelier Cerâmica Viva",
@@ -172,8 +165,6 @@ extension ProdutoArtesanal {
             descricao: "Porta-velas em cerâmica branca com recortes geométricos que projetam sombras. Compatível com velas tea-light. Altura 12 cm.",
             avaliacao: 4.7
         ),
-
-        // MARK: – Alimentos
         ProdutoArtesanal(
             nome: "Barreado Artesanal",
             artesao: "Família Gonçalves",
@@ -210,8 +201,6 @@ extension ProdutoArtesanal {
             descricao: "Erva-mate premium cultivada na serra paranaense. Blend com pitanga e carqueja. Lata reutilizável de 500 g.",
             avaliacao: 4.6
         ),
-
-        // MARK: – Antiguidades
         ProdutoArtesanal(
             nome: "Relógio de Parede Vintage",
             artesao: "Antiguários do Largo",
@@ -239,8 +228,6 @@ extension ProdutoArtesanal {
             descricao: "Disco de vinil 33 RPM com gravações raras de música gaúcha e paranaense dos anos 1970. Estado 8/10. Capa original conservada.",
             avaliacao: 4.5
         ),
-
-        // MARK: – Bijuterias
         ProdutoArtesanal(
             nome: "Colar Pedras Brasileiras",
             artesao: "Joia Nativa",
@@ -268,8 +255,6 @@ extension ProdutoArtesanal {
             descricao: "Pulseira trançada em fio de prata e couro com pedra turquesa natural. Fechamento ajustável. Inspirada nos ornamentos originários do sul do Brasil.",
             avaliacao: 4.6
         ),
-
-        // MARK: – Couro
         ProdutoArtesanal(
             nome: "Carteira em Couro Gravado",
             artesao: "Couro & Arte",

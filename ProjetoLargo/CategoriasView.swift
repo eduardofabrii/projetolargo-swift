@@ -35,8 +35,6 @@ struct CategoriasView: View {
     }
 }
 
-// MARK: – Card de categoria
-
 struct CategoriaCardView: View {
     let categoria: String
     let icone: String

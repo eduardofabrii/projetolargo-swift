@@ -6,9 +6,9 @@ struct ProdutoArtesanal: Identifiable, Hashable {
     let artesao: String
     let preco: Double
     let categoria: String
-    let imagemNome: String   // nome do asset em Assets.xcassets
+    let imagemNome: String
     let descricao: String
-    let avaliacao: Double    // 1.0 – 5.0
+    let avaliacao: Double
     var isFavorito: Bool
 
     init(
@@ -32,13 +32,9 @@ struct ProdutoArtesanal: Identifiable, Hashable {
         self.isFavorito = isFavorito
     }
 
-    // MARK: – Formatação
-
     var precoFormatado: String {
         preco.formatted(.currency(code: "BRL"))
     }
-
-    // MARK: – Identidade Visual
 
     var corCategoria: Color {
         switch categoria {
